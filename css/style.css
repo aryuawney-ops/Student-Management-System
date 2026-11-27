@@ -1,1 +1,146 @@
 
+/* General Settings */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f2f5fa;
+    font-family: Arial, sans-serif;
+    color: #263248;
+    line-height: 1.7;
+}
+
+/* Header */
+
+header {
+    background: linear-gradient(135deg, #3157a4, #6688d5);
+    color: white;
+    padding: 30px 15px;
+    border-radius: 18px;
+}
+
+header h1 {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+header p {
+    margin-bottom: 0;
+}
+
+/* Cards */
+
+.card {
+    border: none;
+    border-radius: 15px;
+    background-color: white;
+}
+
+.section-title {
+    color: #3157a4;
+    font-weight: bold;
+    margin-bottom: 20px;
+    border-right: 4px solid #3157a4;
+    padding-right: 10px;
+}
+
+/* Inputs */
+
+.form-control {
+    border-radius: 9px;
+    padding: 11px;
+}
+
+.form-control:focus {
+    border-color: #5279c5;
+    box-shadow: 0 0 0 0.2rem rgba(49, 87, 164, 0.15);
+}
+
+/* Buttons */
+
+.btn {
+    border-radius: 9px;
+    padding: 11px;
+    font-weight: bold;
+}
+
+.btn-primary {
+    background-color: #3157a4;
+    border-color: #3157a4;
+}
+
+.btn-primary:hover {
+    background-color: #23417f;
+}
+
+.btn-success {
+    background-color: #23845c;
+    border-color: #23845c;
+}
+
+/* Student List */
+
+.student-card {
+    background-color: #f7f9fd;
+    border: 1px solid #e1e7f0;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 12px;
+}
+
+.student-card h5 {
+    color: #3157a4;
+    font-weight: bold;
+}
+
+.empty-message {
+    color: #888;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Report */
+
+.report-card {
+    background-color: #eef7f2;
+    border: 1px solid #c8e5d5;
+    border-radius: 12px;
+    padding: 18px;
+}
+
+.report-card h4 {
+    color: #23845c;
+    font-weight: bold;
+}
+
+.report-card li {
+    margin-bottom: 8px;
+}
+
+/* Footer */
+
+footer {
+    color: #777;
+    padding: 15px;
+    font-size: 14px;
+}
+
+/* Mobile */
+
+@media (max-width: 576px) {
+
+    header {
+        padding: 22px 10px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    .card {
+        padding: 15px !important;
+    }
+
+}
